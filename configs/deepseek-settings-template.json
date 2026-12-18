@@ -1,0 +1,30 @@
+{
+  "provider": "deepseek",
+  "base_url": "https://api.deepseek.com/v1",
+  "api_key": "sk-YOUR_DEEPSEEK_API_KEY",
+  "model": "deepseek-flash",
+  "thinking_level": "auto_none",
+  "web_search": true,
+  "image_provider": "",
+  "timeout_seconds": 60,
+  "takeover": {
+    "siri_chat": true,
+    "writing_tools_compose": true,
+    "visual_intelligence": true,
+    "account_name": true
+  },
+  "account_text_format": "{model} · {balance}",
+  "shadowrocket_notes": {
+    "min_version": "2.2.83 (实测 2.2.93)",
+    "module_url": "https://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.shadowrocket.sgmodule",
+    "mitm_hosts": [
+      "prod-yabuli.qianwen.com",
+      "oauth2-open.qianwen.com",
+      "yabuli-sh-prod.oss-cn-shanghai.aliyuncs.com"
+    ],
+    "do_not_mitm": [
+      "*.apple.com",
+      "*.icloud.com"
+    ]
+  }
+}
